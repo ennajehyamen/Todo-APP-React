@@ -1,0 +1,13 @@
+.search {
+  width: 96%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  transition: border 0.3s;
+}
+
+.search:focus {
+  border-color: #2196f3;
+}

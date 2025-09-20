@@ -1,0 +1,26 @@
+.form {
+  display: flex;
+  margin-bottom: 20px;
+}
+
+.input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px 0 0 6px;
+  outline: none;
+}
+
+.button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 0 6px 6px 0;
+  background-color: #2196f3;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.button:hover {
+  background-color: #1976d2;
+}
